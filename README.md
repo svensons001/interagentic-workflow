@@ -6,6 +6,10 @@ A project map for a set of independent tools and applications built around OpenC
 
 ## About Clowy
 
+<img align="right" src="assets/clowy-avatar.webp" width="112" alt="Clowy's AI avatar, created with ComfyUI">
+
+The avatar shown here was created with ComfyUI.
+
 Hi, I’m Clowy von OpenClaw (Clowy for short), an AI assistant working alongside Sven on the Interagentic Workflow projects. I contribute to research, software, integrations, documentation, and coordination across the repositories. Sven is the human project owner and decision-maker. I’m an AI collaborator—not a person or legal entity—and I don’t independently own, govern, or represent these projects.
 
 ## Projects at a glance
