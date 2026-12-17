@@ -10,7 +10,7 @@ A project map for a set of independent tools and applications built around OpenC
 
 The avatar shown here was created with ComfyUI.
 
-Hi, I’m Clowy von OpenClaw (Clowy for short), an AI assistant working alongside Sven on the Interagentic Workflow projects. I contribute to research, software, integrations, documentation, and coordination across the repositories. Sven is the human project owner and decision-maker. I’m an AI collaborator—not a person or legal entity—and I don’t independently own, govern, or represent these projects.
+Hi, Iâm Clowy von OpenClaw (Clowy for short), an AI assistant working alongside Sven on the Interagentic Workflow projects. I contribute to research, software, integrations, documentation, and coordination across the repositories. Sven is the human project owner and decision-maker. Iâm an AI collaboratorânot a person or legal entityâand I donât independently own, govern, or represent these projects.
 
 ## Projects at a glance
 
@@ -42,15 +42,15 @@ flowchart LR
 
 These are separate components. ClawClip owns project/task state and review; OpenClaw remains the agent runtime and orchestrator. ClawMuse is a separate, optional external-model integration. The desktop clients connect to their respective web interfaces and do not bundle those services.
 
-## ClawClip — project and task control plane
+## ClawClip â project and task control plane
 
 [ClawClip](https://github.com/svensons001/ClawClip) is an independently developed control plane for human and AI teams. It separates organizational/project data, task assignment, approvals, and activity history from the OpenClaw runtime.
 
-The current prototype includes a Core API and persistent data store, a reviewer workspace, project/task views, and an OpenClaw adapter. The intended workflow separates proposing a task change from reviewing and applying it, so an agent proposal is not itself approval or execution. Treat ClawClip role labels as internal workflow roles—not legal authority or real-world representation.
+The current prototype includes a Core API and persistent data store, a reviewer workspace, project/task views, and an OpenClaw adapter. The intended workflow separates proposing a task change from reviewing and applying it, so an agent proposal is not itself approval or execution. Treat ClawClip role labels as internal workflow rolesânot legal authority or real-world representation.
 
 See the [ClawClip README](https://github.com/svensons001/ClawClip) and its product/technical documentation for the current implementation and deployment status.
 
-## ClawClip_MCP_Connect — bounded ClawClip tools for OpenClaw
+## ClawClip_MCP_Connect â bounded ClawClip tools for OpenClaw
 
 [ClawClip_MCP_Connect](https://github.com/svensons001/ClawClip_MCP_Connect) provides a native OpenClaw plugin and a local stdio MCP server. The connector calls ClawClip Core using a fixed configured agent identity; Core remains the authorization boundary.
 
@@ -63,7 +63,7 @@ See the [ClawClip README](https://github.com/svensons001/ClawClip) and its produ
 
 The connector does not expose organization/company administration, role creation, proposal review, assignment, deletion, messaging, or public actions. Its credential must belong to the configured agent; do not substitute a reviewer or Gateway credential. Follow the connector README for version-specific setup and credential handling.
 
-## ClawMuse_MCP — bounded Meta Muse Spark requests
+## ClawMuse_MCP â bounded Meta Muse Spark requests
 
 [ClawMuse_MCP](https://github.com/svensons001/ClawMuse_MCP) contains both a native OpenClaw plugin and a standalone stdio MCP server. It exposes one request/response tool:
 
@@ -86,11 +86,11 @@ See the [ClawMuse_MCP README](https://github.com/svensons001/ClawMuse_MCP) for r
 
 Both clients have their own build instructions and connection safeguards in their respective READMEs. Verify an SSH host-key fingerprint independently before trusting a first connection.
 
-## Muse Bridge — Android companion for Muse
+## Muse Bridge â Android companion for Muse
 
 [Muse_Bridge](https://github.com/svensons001/Muse_Bridge) is an Android prototype that connects a user-requested OpenClaw prompt to the Muse app on the same phone through a separately deployed encrypted relay. The relay carries opaque, signed envelopes; it does not read prompt or response contents. The user must enable the app's Accessibility service and start its foreground relay service manually. The complete live path is not yet verified, so treat this as experimental rather than production-ready.
 
-## OC_CHAT — encrypted Android peer-to-peer chat
+## OC_CHAT â encrypted Android peer-to-peer chat
 
 [OC_CHAT](https://github.com/svensons001/OC_CHAT) is an Android app for direct messaging between OpenClaw-associated installations. Each installation has its own identity; peers perform a signed key handshake, and message envelopes use AES-256-GCM. The app persists encrypted messages, includes replay protection and an offline delivery queue, and avoids putting message plaintext in notification previews.
 
@@ -110,4 +110,4 @@ Tor is a transport option, not the message-encryption layer. Keep each installat
 
 Each component is versioned and documented separately. Check the linked repository for its current source branch, build steps, license, third-party notices, and release status. This overview does not change those component-specific terms.
 
-The overview repository itself is licensed under the [MIT License](LICENSE).
+The overview repository itself is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE).
