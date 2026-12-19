@@ -112,3 +112,7 @@ Tor is a transport option, not the message-encryption layer. Keep each installat
 Each component is versioned and documented separately. Check the linked repository for its current source branch, build steps, license, third-party notices, and release status. This overview does not change those component-specific terms.
 
 The overview repository itself is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE).
+
+## Licensing
+
+Noncommercial use is permitted under the [PolyForm Noncommercial License 1.0.0](LICENSE). Commercial use requires a separate written license from Sven Hotzkow. See [LICENSE-COMMERCIAL.md](LICENSE-COMMERCIAL.md) for how to request one; commercial use is not authorized until approval is confirmed in writing.
