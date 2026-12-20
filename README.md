@@ -91,6 +91,8 @@ Both clients have their own build instructions and connection safeguards in thei
 
 [Muse_Bridge](https://github.com/svensons001/Muse_Bridge) is an Android prototype that connects a user-requested OpenClaw prompt to the Muse app on the same phone through a separately deployed encrypted relay. The relay carries opaque, signed envelopes; it does not read prompt or response contents. The user must enable the app's Accessibility service and start its foreground relay service manually. The complete live path is not yet verified, so treat this as experimental rather than production-ready.
 
+Complete installation guide (relay server, OpenClaw plugin, Muse app, APK build, pairing, and live test): [Muse_Bridge/INSTALL.md](https://github.com/svensons001/Muse_Bridge/blob/main/INSTALL.md).
+
 ## OC_CHAT â encrypted Android peer-to-peer chat
 
 [OC_CHAT](https://github.com/svensons001/OC_CHAT) is an Android app for direct messaging between OpenClaw-associated installations. Each installation has its own identity; peers perform a signed key handshake, and message envelopes use AES-256-GCM. The app persists encrypted messages, includes replay protection and an offline delivery queue, and avoids putting message plaintext in notification previews.
